@@ -1,4 +1,40 @@
 User-agent: *
 Allow: /
 
+# AI Overview & Search AI
+User-agent: Google-Extended
+Allow: /
+
+# ChatGPT / OpenAI
+User-agent: GPTBot
+Allow: /
+
+# Anthropic Claude
+User-agent: ClaudeBot
+Allow: /
+
+# Meta AI
+User-agent: meta-externalagent
+Allow: /
+
+# Amazon Alexa / AI
+User-agent: Amazonbot
+Allow: /
+
+# Apple AI
+User-agent: Applebot-Extended
+Allow: /
+
+# Common Crawl (AI training datasets)
+User-agent: CCBot
+Allow: /
+
+# TikTok AI
+User-agent: Bytespider
+Allow: /
+
+# Perplexity AI
+User-agent: PerplexityBot
+Allow: /
+
 Sitemap: https://getreelaudio.com/sitemap.xml
