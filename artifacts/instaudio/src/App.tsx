@@ -50,11 +50,15 @@ const queryClient = new QueryClient();
 // redirected to the plain English path.
 const ENGLISH_ONLY_PREFIXES = ['/blog', '/about', '/contact', '/privacy', '/terms', '/dmca'];
 
+const SITE_URL = 'https://getreelaudio.com';
+
 /**
  * Placed inside WouterRouter so useLocation() returns the path WITHIN the
  * router base (i.e. already stripped of the lang prefix). If the current
- * page is English-only and the user somehow arrived via a locale URL, we do
- * a hard redirect to the English version.
+ * page is English-only and the user somehow arrived via a locale URL:
+ *  1. Immediately inject noindex + correct canonical so crawlers never
+ *     waste crawl budget on or index this redirect URL.
+ *  2. Then do the hard redirect for real browsers.
  */
 function EnglishOnlyRedirect({ lang }: { lang: Lang }) {
   const [location] = useLocation();
@@ -64,7 +68,24 @@ function EnglishOnlyRedirect({ lang }: { lang: Lang }) {
       (p) => location === p || location.startsWith(p + '/')
     );
     if (isEnglishOnly) {
-      // location is already the plain path without the lang prefix
+      // Step 1: Signal crawlers immediately before any redirect fires.
+      // noindex prevents indexing this locale+English-only URL.
+      let robotsMeta = document.querySelector<HTMLMetaElement>('meta[name="robots"]');
+      if (!robotsMeta) {
+        robotsMeta = document.createElement('meta');
+        robotsMeta.setAttribute('name', 'robots');
+        document.head.appendChild(robotsMeta);
+      }
+      robotsMeta.setAttribute('content', 'noindex, follow');
+
+      // Point canonical at the correct English URL so crawlers know the
+      // authoritative version even if they somehow reach this locale path.
+      const englishUrl = `${SITE_URL}${location || '/'}`;
+      let canonicalLink = document.querySelector<HTMLLinkElement>('link[rel="canonical"]');
+      if (canonicalLink) canonicalLink.setAttribute('href', englishUrl);
+
+      // Step 2: Redirect the actual browser to the English URL.
+      // location is already the plain path without the lang prefix.
       window.location.replace(location || '/');
     }
   }, [lang, location]);
@@ -129,20 +150,32 @@ function Router() {
 }
 
 function LanguageAutoDetect({ lang }: { lang: Lang }) {
-  const [location, navigate] = useLocation();
+  const [location] = useLocation();
 
   useEffect(() => {
     if (lang !== 'en') return;
+
     const stored = localStorage.getItem(LS_LANG_KEY) as Lang | null;
+
+    // User has a stored non-English preference: redirect to their locale URL.
+    // e.g. visiting /faq with stored='es' → /es/faq
+    // Bug fix: the previous code called addLangToPath then immediately stripped
+    // the prefix it just added, making the navigate a no-op. Now we do a proper
+    // hard redirect because changing the lang prefix requires a router-base change.
     if (stored && stored !== 'en' && (SUPPORTED_LANGS as readonly string[]).includes(stored)) {
-      navigate(addLangToPath(location, stored).replace(`/${stored}`, '') || '/', { replace: true });
+      const targetPath = addLangToPath(location === '/' ? '' : location, stored as Lang);
+      window.location.replace(targetPath || `/${stored}`);
       return;
     }
-    if (stored) return;
+
+    // Nothing stored yet: detect from the browser's Accept-Language preference.
+    if (stored) return; // stored === 'en', user explicitly chose English
     const detected = getBrowserLang();
     if (detected !== 'en') {
       localStorage.setItem(LS_LANG_KEY, detected);
-      window.location.href = addLangToPath(window.location.pathname, detected);
+      // Use replace so the browser's Back button skips the English version,
+      // avoiding a redirect loop when users press Back.
+      window.location.replace(addLangToPath(window.location.pathname, detected));
     }
   }, []);
 
