@@ -1,0 +1,36 @@
+The sitemap.xml is broken — it's currently outputting as plain unstructured text instead of valid XML. When viewing https://[domain]/sitemap.xml, the output shows URLs, changefreq, and priority values all concatenated together as plain text (e.g. "https://getreelaudio.com/ weekly 1.0 https://getreelaudio.com/es weekly 0.9...") with NO actual XML tags at all. This is not a valid sitemap and Google Search Console will reject it.
+
+REQUIRED FIX:
+
+1. The sitemap generation code must output PROPER valid XML, following the sitemap protocol schema exactly, wrapped correctly like this:
+
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://getreelaudio.com/</loc>
+    <lastmod>2026-07-09</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://getreelaudio.com/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://getreelaudio.com/es" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://getreelaudio.com/pt" />
+    ... (all other locales)
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://getreelaudio.com/" />
+  </url>
+  <!-- repeat for every URL -->
+</urlset>
+
+2. Every <url> block must have its own separate <loc>, <lastmod>, <changefreq>, and <priority> tags — these must NOT be concatenated as plain strings. Check the sitemap generation function/script for likely causes: probably values are being joined into a plain text/string response instead of being serialized as proper XML elements, or the response Content-Type header is not set correctly.
+
+3. Set the correct Content-Type response header for the sitemap route/file: "application/xml" or "text/xml" (not text/plain or text/html) — this is likely why the browser isn't rendering it as structured XML at all.
+
+4. Add the missing hreflang alternate <xhtml:link> tags inside EVERY <url> block for the 7 translatable pages (Home, Reels, Stories, Highlights, Hub, FAQ, How It Works), listing all language versions plus x-default — these are currently completely missing from the sitemap output.
+
+5. Confirm blog posts, blog listing, about, contact, privacy, terms, and dmca continue to appear ONLY ONCE each (English, no locale prefix, no hreflang block needed since they're not translated) — this part of the logic looks correct already, just needs to be wrapped in proper XML syntax.
+
+6. Validate the final sitemap.xml using an XML validator or the sitemap protocol schema to confirm it's well-formed (no syntax errors, properly closed tags, valid nesting).
+
+After fixing, show me:
+- The full corrected sitemap.xml output (or at least the first 5-10 <url> entries) so I can confirm it's valid XML with proper hreflang blocks
+- Confirmation that Content-Type header is now application/xml or text/xml
+- Confirmation the file passes basic XML validation

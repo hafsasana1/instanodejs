@@ -1,0 +1,43 @@
+Found a broader version of the same bug: it's not just the blog listing page — individual blog posts (e.g. /pt/some-post-slug) AND other non-translatable pages (About, Contact, Privacy Policy, Terms of Service, DMCA) are ALSO incorrectly being generated with locale prefixes for every language. These pages should never have locale variants — they should exist ONLY once, in English, at their original path.
+
+ROOT CAUSE: prerender.js is likely looping through ALL routes × ALL locales by default, with only a partial/incomplete exclusion list (which is why blog listing was excluded in isolation before, but blog post pages and legal pages were missed).
+
+REQUIRED FIX — do this properly and comprehensively this time:
+
+1. In prerender.js, create ONE explicit list of "translatable routes" (the ONLY routes that should be looped through all locales):
+   - Home (/)
+   - Reels (/reels)
+   - Stories (/stories)
+   - Highlights (/highlights)
+   - Hub (whatever its path is)
+   - How It Works (/how-it-works)
+   - FAQ (/faq)
+
+2. Everything else in the site — including but not limited to:
+   - Blog listing (/blog)
+   - Every individual blog post (/blog/[slug] for ALL posts, dynamically, not just the ones currently existing)
+   - About (/about)
+   - Contact (/contact)
+   - Privacy Policy (/privacy)
+   - Terms of Service (/terms)
+   - DMCA (/dmca)
+   
+   ...must be generated ONLY ONCE, in English, at their original un-prefixed path — with NO locale-prefixed duplicates generated at all (no /es/about, /pt/contact, /fr/privacy, /pt/blog-post-slug, etc.)
+
+3. Change the core loop logic so that instead of generating all routes for all locales and then trying to exclude some, it explicitly does:
+   - For each route in the "translatable routes" list → generate one static file per locale (as already working for Home/Reels/etc.)
+   - For every other route (blog listing, all blog posts, about, contact, privacy, terms, dmca) → generate exactly ONE static file, in English, at its plain path, regardless of how many locales are configured.
+
+4. Delete any already-generated incorrect locale-prefixed static files for these excluded routes from the build output (e.g. any /es/about, /pt/contact, /fr/privacy, /{locale}/blog-post-slug files that currently exist).
+
+5. Make sure canonical tags for all these English-only pages point to their own plain English URL (e.g. /about, /privacy, /blog/[slug]) with no locale variants ever referenced.
+
+6. Update sitemap.xml generation to follow this same explicit "translatable routes list vs everything else" logic, so it only lists locale variants for the 7 translatable pages, and lists every other page (blog posts, legal pages, about, contact) exactly once in English.
+
+7. Update internal navigation/footer link generation to also follow this same rule — confirm no locale-prefixed links are being generated anywhere in the UI for these excluded pages.
+
+After fixing, show me:
+- The final explicit list of routes considered "translatable" vs "English-only" used in the code
+- Confirmation that no locale-prefixed static files exist anymore for blog posts, blog listing, about, contact, privacy, terms, or dmca
+- Total count of static files now generated (should be: 7 translatable pages × number of locales, PLUS all blog posts + about + contact + privacy + terms + dmca each generated exactly once)
+- Confirmation sitemap.xml and internal navigation links match this same rule

@@ -1,0 +1,13 @@
+# Netscape HTTP Cookie File
+# Copy this file to instagram.txt and fill in your real cookie values.
+# instagram.txt is gitignored — never commit real credentials.
+#
+# To obtain cookies: log in to Instagram in your browser, then export cookies
+# using a browser extension such as "Get cookies.txt LOCALLY".
+#
+# Alternatively, set the INSTAGRAM_SESSIONID environment variable instead.
+#
+# Format: <domain> <include_subdomains> <path> <secure> <expiry> <name> <value>
+#
+# .instagram.com  TRUE  /  TRUE  9999999999  sessionid  YOUR_SESSION_ID_HERE
+# .instagram.com  TRUE  /  TRUE  9999999999  ds_user_id  YOUR_USER_ID_HERE

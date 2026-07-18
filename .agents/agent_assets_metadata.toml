@@ -1,0 +1,8 @@
+uploads = []
+generated = []
+
+[[outputs]]
+id = "js6D1WW6uizTgfo0JapDM"
+uri = "file://artifacts/instaudio/public/og-card.png"
+type = "image"
+title = "InstaAudio OG Social Card (1200×630)"

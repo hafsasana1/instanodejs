@@ -1,0 +1,56 @@
+Update the SEO meta titles and meta descriptions across the project to match the values below. 
+For each page/component, find the existing <title> tag and meta description tag (or the SEO/Head/Helmet component being used, e.g. react-helmet, Next.js metadata, or a custom SEOHead component) and replace the current title and description with the new ones. Keep all other meta tags (og:title, og:description, twitter:card, etc.) in sync with these new values unless told otherwise. Do not change routing, page content, or component structure — only update the SEO metadata.
+
+1. Home
+Title: Instagram Audio Downloader – GetReelAudio
+Description: Download Instagram audio from Reels, Stories, Posts & Highlights in MP3/M4A. No login, no app, no watermark — free & fast.
+
+2. InstagramReelsAudioDownload.tsx
+Title: Instagram Reels to MP3 – GetReelAudio
+Description: Download Instagram Reels audio as MP3 or M4A in high quality. Paste the link and save instantly — no login, no watermark, no app needed.
+
+3. InstagramStoriesAudioDownload.tsx
+Title: Instagram Story Audio Downloader
+Description: Extract and download Instagram Story audio in MP3 or M4A. Free, fast, and works online with no login or software installation.
+
+4. InstagramHighlightsDownload.tsx
+Title: Instagram Highlights Audio Downloader
+Description: Download audio from Instagram Highlights in MP3 or M4A. Free online tool, no login, no watermark — works on all devices.
+
+5. InstagramAudioDownloadHub.tsx
+Title: Instagram Audio Tools – GetReelAudio
+Description: Explore all Instagram audio tools in one place — Reels, Stories, Highlights & Posts. Download audio online free in MP3 or M4A.
+
+6. How It Works
+Title: How to Download Instagram Audio
+Description: Learn how to download Instagram audio from Reels, Stories, and Highlights in a few simple steps with GetReelAudio.
+
+7. FAQ
+Title: Instagram Audio Downloader FAQ
+Description: Answers to common questions about downloading Instagram audio — formats, compatibility, privacy, and troubleshooting.
+
+8. Blog
+Title: Instagram Audio Tips & Guides
+Description: Guides and tutorials on downloading Instagram audio, Reels, Stories, MP3 conversion, and new Instagram features.
+
+9. About
+Title: About GetReelAudio
+Description: Learn about GetReelAudio's mission to provide a fast, secure, and free Instagram audio downloading experience.
+
+10. Contact
+Title: Contact GetReelAudio
+Description: Need help? Contact GetReelAudio for support, feedback, partnerships, or general questions.
+
+11. Privacy Policy
+Title: Privacy Policy – GetReelAudio
+Description: Read our Privacy Policy to understand how GetReelAudio protects your data and ensures a safe user experience.
+
+12. Terms of Service
+Title: Terms of Service – GetReelAudio
+Description: Review the terms and conditions for using GetReelAudio, including acceptable use and service limitations.
+
+13. DMCA
+Title: DMCA & Copyright Policy – GetReelAudio
+Description: Learn about GetReelAudio's DMCA process and how to submit a copyright infringement notice.
+
+After updating, show me a diff or summary of every file changed so I can verify each page's meta was updated correctly.

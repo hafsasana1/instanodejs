@@ -1,0 +1,23 @@
+Good progress on finding the 45 new keys. Before translating those, please do ONE more deep pass specifically on these areas which are commonly missed:
+
+1. The long-form "What Is Get Reel Audio?" section near the bottom of the Home page (the multi-paragraph descriptive text explaining what the tool does, how Instagram works, file formats, device compatibility, legal/safety notes, etc.) — this is often written as one big block of hardcoded text rather than broken into translation keys. Check if this entire section is using translation keys or if it's hardcoded English paragraphs directly in the component.
+
+2. The footer — check ALL footer content: column headings (e.g. "Company", "Popular Tools", "Legal"), each individual footer link label, copyright text, and any tagline/description text in the footer. Footers are very commonly missed during translation audits because they're in a separate Footer.tsx component that doesn't get checked when auditing page-specific components.
+
+3. The comparison table's actual row VALUES if there are any beyond just row labels (e.g. checkmarks with text like "Unlimited" or "720p only" inside table cells, not just the row name).
+
+4. Any small print / disclaimer text (e.g. under stats bar, under CTAs, under format cards) — short helper text is often skipped since it's easy to overlook visually.
+
+5. Any button/CTA text that appears multiple times across sections (e.g. "Learn more", "Explore guides and tutorials", "See all FAQs", "Add to list") — confirm each instance pulls from a translation key, not just the first occurrence found.
+
+For anything found in this pass:
+- Add the missing keys to en.json
+- Add the same keys with English placeholder text to all 11 other locale JSON files
+- Replace the hardcoded text in the relevant components with the translation function calls
+
+After this pass, give me:
+- Complete list of any NEWLY found hardcoded strings from this round (footer, "What Is" section, disclaimers, repeated CTAs)
+- Confirm total key count now across all components
+- Confirm all 12 locale files still have matching keys
+
+Once this is fully done and confirmed with NO hardcoded strings left anywhere on the homepage, THEN proceed with translating all the placeholder English keys (the 45 from before + any new ones from this pass) into the other 11 languages, using the same batch approach as before (2 languages at a time, verified after each batch).

@@ -1,0 +1,24 @@
+There's a critical SEO issue: when viewing "Page Source" (raw server HTML, not the rendered DOM) on any translated tool page (e.g. /es, /pt, /fr versions of Home, Reels, Stories, Highlights, Hub, FAQ, How It Works), the meta title and meta description still show the ENGLISH version — even though the browser tab and visible content correctly show the translated version.
+
+This means the language/meta switching is happening CLIENT-SIDE (via JavaScript after the page loads), not SERVER-SIDE. This is a serious problem because Google and other crawlers primarily read the raw HTML response (same as "View Page Source"), not the JS-rendered version. As a result, every language version of the site will currently get indexed with English meta tags, and the multi-language SEO setup will not work correctly.
+
+Please fix this by ensuring the meta title, meta description, hreflang tags, and <html lang="..."> attribute are all set SERVER-SIDE (or at build time via static generation) based on the URL's locale — BEFORE the HTML is sent to the browser. Specifically:
+
+1. Identify what rendering method this project uses (e.g. Next.js App Router with generateMetadata, Next.js Pages Router with next/head + getServerSideProps/getStaticProps, or another framework/SSR setup).
+
+2. Make sure the correct translated title, description, and hreflang tags are being generated based on the requested locale/URL path at the server/build level — not injected or swapped after the page loads on the client.
+
+3. If using Next.js App Router, use the generateMetadata function (which runs server-side) instead of manipulating document.title or meta tags via useEffect or client-side hooks.
+
+4. If using Next.js Pages Router, use getStaticProps or getServerSideProps to fetch the correct locale's meta data and pass it to next/head so it's rendered in the initial HTML response.
+
+5. If this is a plain React SPA (Vite/CRA without SSR), flag this clearly to me because client-only rendering fundamentally cannot serve different raw HTML per language to crawlers — in that case, we would need to either migrate to a framework with SSR/SSG (like Next.js or Astro) or use a pre-rendering/prerendering service.
+
+After fixing, verify by:
+- Doing a "View Page Source" (not inspect element) on at least 3 different translated pages (e.g. /es, /pt, /fr for the Home page)
+- Confirming the raw HTML includes the correct translated <title>, meta description, hreflang tags, and lang attribute for that specific locale — not English
+
+Show me:
+- Which rendering method/framework this project currently uses
+- What was changed to fix this
+- A copy-paste-ready summary confirming which pages now correctly serve translated meta tags in raw server HTML, and any pages/issues still pending

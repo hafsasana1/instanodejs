@@ -1,0 +1,67 @@
+Implement multi-language (i18n) support for this website with the following requirements:
+
+SCOPE:
+- Translate ONLY these pages into multiple languages:
+  - Home page
+  - InstagramReelsAudioDownload.tsx
+  - InstagramStoriesAudioDownload.tsx
+  - InstagramHighlightsDownload.tsx
+  - InstagramAudioDownloadHub.tsx
+  - How It Works
+  - FAQ
+- Do NOT translate the Blog listing page or individual blog posts — keep all blog content in English only, regardless of which language the rest of the site is showing.
+- About, Contact, Privacy Policy, Terms of Service, and DMCA can stay English-only for now.
+
+LANGUAGES TO SUPPORT (initial set):
+English (en - default), Spanish (es), Portuguese (pt), French (fr), German (de), Italian (it), Turkish (tr), Arabic (ar), Hindi (hi), Indonesian (id), Hungarian (hu), Russian (ru)
+
+TECHNICAL IMPLEMENTATION:
+
+1. Translation storage:
+   - Use static JSON files per language, one file per language stored in a /locales or /translations folder (e.g. /locales/en.json, /locales/es.json, etc.)
+   - Each JSON file should contain key-value pairs for every translatable string (titles, headings, buttons, meta title, meta description, UI text) used on the pages listed above.
+   - Use an i18n library appropriate for the framework (e.g. next-intl or i18next for Next.js, or react-i18next for React/Vite). Detect the current framework in the project first and use the matching library.
+   - Generate the initial translations for each language using AI translation (accurate, natural, not literal machine translation) for all the strings on the pages listed above, and populate each JSON file.
+
+2. URL structure:
+   - Each language should have its own path prefix, e.g.:
+     / (default English)
+     /es
+     /pt
+     /fr
+     /de
+     /it
+     /tr
+     /ar
+     /hi
+     /id
+     /hu
+     /ru
+   - Sub-pages should follow the same pattern, e.g. /es/reels, /es/stories, /es/highlights, /es/faq, /es/how-it-works, etc.
+   - Blog URLs should NOT get language prefixes — they stay as-is in English for every locale.
+
+3. Auto-language detection:
+   - On first visit, detect the user's browser language using the `Accept-Language` header (not IP/geo-based, since browser language is more reliable for actual language preference).
+   - If the detected language matches one of the supported languages, redirect the user to that language's URL prefix automatically (e.g. a browser set to Spanish gets redirected to /es).
+   - If no match is found, default to English (/).
+   - Remember the user's manually selected language (if they switch manually) using a cookie or localStorage so they aren't redirected again on future visits.
+   - Add a visible language switcher in the header/footer so users can manually change language at any time.
+
+4. SEO requirements (very important):
+   - Add `hreflang` alternate tags in the <head> of every translated page, listing all language versions of that page plus an `x-default` pointing to the English version. Example:
+     <link rel="alternate" hreflang="en" href="https://getreelaudio.com/" />
+     <link rel="alternate" hreflang="es" href="https://getreelaudio.com/es" />
+     <link rel="alternate" hreflang="x-default" href="https://getreelaudio.com/" />
+   - Translate the meta title and meta description for each supported language on the pages listed above (pull from the same JSON translation files).
+   - Update sitemap.xml to include every language version of every translated page (so all language URLs get indexed by Google). Blog URLs should appear only once (English only) in the sitemap.
+   - Make sure each language version returns proper unique HTML (not just JS-rendered client-side text) so Google can crawl and index each language as a separate page — server-side rendering or static generation preferred, not client-only translation.
+   - Set the `lang` attribute on the <html> tag dynamically based on the active language.
+
+5. Fallback handling:
+   - If a translation key is missing in a given language file, fall back to the English string instead of breaking the page.
+
+After implementation, show me:
+- The folder structure of the translation files created
+- A sample of one populated JSON file (e.g. es.json)
+- Confirmation that hreflang tags and sitemap.xml are correctly generated for all languages
+- Confirmation that blog pages remain English-only and are not part of the language routing

@@ -1,0 +1,27 @@
+kind = "web"
+previewPath = "/"
+title = "InstaAudio - Instagram Audio Downloader"
+version = "1.0.0"
+id = "artifacts/instaudio"
+router = "path"
+
+[[services]]
+name = "web"
+paths = [ "/" ]
+localPort = 23219
+
+[services.development]
+run = "pnpm --filter @workspace/instaudio run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/instaudio", "run", "build" ]
+serve = "static"
+publicDir = "artifacts/instaudio/dist/public"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "23219"
+BASE_PATH = "/"

@@ -1,0 +1,684 @@
+{
+  "es": {
+    "common": {
+      "extractingAudio": "Extrayendo Audio…",
+      "downloadError": "No se pudo descargar el audio. Verifica el enlace e inténtalo de nuevo.",
+      "formatAudio": "Audio {{format}}"
+    },
+    "home": {
+      "comparison": {
+        "eyebrow": "Por Qué Get Reel Audio",
+        "h2": "¿Por Qué Usar Nuestro Descargador de Audio de Instagram?",
+        "subtitle": "No todos los descargadores son iguales. Así es como Get Reel Audio se compara con las alternativas, función por función.",
+        "colFeature": "Función",
+        "colOthers": "Otros",
+        "footnote": "⚠️ = disponible en algunas herramientas con limitaciones · ❌ = no disponible o requiere registro",
+        "row": {
+          "mp3Download": "Descarga en MP3",
+          "m4aDownload": "Descarga en M4A",
+          "noLogin": "Sin Inicio de Sesión",
+          "unlimited": "Descargas Ilimitadas",
+          "highQuality": "Audio de Alta Calidad",
+          "fastExtraction": "Extracción Rápida",
+          "noAds": "Sin Anuncios"
+        }
+      },
+      "whatCanDownload": {
+        "eyebrow": "Contenido Compatible",
+        "h2": "¿Qué Puedes Descargar?",
+        "subtitle": "Get Reel Audio funciona con todo tipo de contenido de audio de Instagram: desde Reels virales hasta grabaciones originales de creadores y todo lo demás.",
+        "i1Title": "Audio de Reels de Instagram",
+        "i1Desc": "Extrae la música de fondo o la voz en off de cualquier Reel público de Instagram en segundos.",
+        "i2Title": "Audio de Historias de Instagram",
+        "i2Desc": "Guarda las pistas de audio de las Historias de Instagram antes de que desaparezcan a las 24 horas.",
+        "i3Title": "Audio de Videos de Instagram",
+        "i3Desc": "Extrae el audio de cualquier video largo de Instagram en el formato que elijas.",
+        "i4Title": "Audio de Publicaciones de Instagram",
+        "i4Desc": "Descarga el audio incluido en publicaciones estándar de fotos o videos de Instagram.",
+        "i5Title": "Música de Instagram",
+        "i5Desc": "Guarda las pistas de música con licencia más populares usadas en Reels, Historias y Publicaciones.",
+        "i6Title": "Voces en Off",
+        "i6Desc": "Descarga narraciones, voces en off y audio hablado de cualquier publicación pública.",
+        "i7Title": "Clips de Podcast",
+        "i7Desc": "Captura fragmentos de podcasts y clips de entrevistas compartidos como Reels o videos.",
+        "i8Title": "Efectos de Sonido",
+        "i8Desc": "Extrae efectos de sonido y muestras de audio usadas en contenido creativo de Instagram.",
+        "i9Title": "Música en Tendencia",
+        "i9Desc": "Consigue clips de audio virales y sonidos de moda antes de que pasen de moda.",
+        "i10Title": "Audio Original",
+        "i10Desc": "Descarga audio original creado y subido directamente por creadores de Instagram."
+      },
+      "statsBar": {
+        "supports": "Compatible con",
+        "reels": "Reels de Instagram",
+        "stories": "Historias de Instagram",
+        "posts": "Publicaciones de Instagram",
+        "videos": "Videos de Instagram",
+        "carousel": "Carruseles de Instagram",
+        "audio": "Audio de Instagram",
+        "music": "Música de Instagram",
+        "voiceovers": "Voces en Off de Instagram"
+      }
+    }
+  },
+  "pt": {
+    "common": {
+      "extractingAudio": "Extraindo Áudio…",
+      "downloadError": "Falha ao baixar o áudio. Verifique o link e tente novamente.",
+      "formatAudio": "Áudio {{format}}"
+    },
+    "home": {
+      "comparison": {
+        "eyebrow": "Por Que o Get Reel Audio",
+        "h2": "Por Que Usar Nosso Downloader de Áudio do Instagram?",
+        "subtitle": "Nem todos os downloaders são iguais. Veja como o Get Reel Audio se compara às alternativas, recurso por recurso.",
+        "colFeature": "Recurso",
+        "colOthers": "Outros",
+        "footnote": "⚠️ = disponível em algumas ferramentas com limitações · ❌ = não disponível ou requer cadastro",
+        "row": {
+          "mp3Download": "Download em MP3",
+          "m4aDownload": "Download em M4A",
+          "noLogin": "Sem Login",
+          "unlimited": "Downloads Ilimitados",
+          "highQuality": "Áudio de Alta Qualidade",
+          "fastExtraction": "Extração Rápida",
+          "noAds": "Sem Anúncios"
+        }
+      },
+      "whatCanDownload": {
+        "eyebrow": "Conteúdo Compatível",
+        "h2": "O Que Você Pode Baixar?",
+        "subtitle": "O Get Reel Audio funciona com todo tipo de conteúdo de áudio do Instagram — de Reels virais a gravações originais de criadores e tudo mais.",
+        "i1Title": "Áudio de Reels do Instagram",
+        "i1Desc": "Extraia a música de fundo ou a narração de qualquer Reel público do Instagram em segundos.",
+        "i2Title": "Áudio de Stories do Instagram",
+        "i2Desc": "Salve as trilhas de áudio dos Stories do Instagram antes que desapareçam após 24 horas.",
+        "i3Title": "Áudio de Vídeos do Instagram",
+        "i3Desc": "Extraia o áudio de qualquer vídeo longo do Instagram no formato que preferir.",
+        "i4Title": "Áudio de Publicações do Instagram",
+        "i4Desc": "Baixe o áudio incluído em publicações padrão de fotos ou vídeos do Instagram.",
+        "i5Title": "Música do Instagram",
+        "i5Desc": "Salve as faixas de música licenciadas mais populares usadas em Reels, Stories e Publicações.",
+        "i6Title": "Narrações",
+        "i6Desc": "Baixe narrações, locuções e áudio falado de qualquer publicação pública.",
+        "i7Title": "Trechos de Podcast",
+        "i7Desc": "Capture trechos de podcasts e entrevistas compartilhados como Reels ou vídeos.",
+        "i8Title": "Efeitos Sonoros",
+        "i8Desc": "Extraia efeitos sonoros e amostras de áudio usados em conteúdo criativo do Instagram.",
+        "i9Title": "Músicas em Alta",
+        "i9Desc": "Baixe clipes de áudio virais e sons em alta antes que saiam de moda.",
+        "i10Title": "Áudio Original",
+        "i10Desc": "Baixe áudio original criado e enviado diretamente por criadores do Instagram."
+      },
+      "statsBar": {
+        "supports": "Compatível com",
+        "reels": "Reels do Instagram",
+        "stories": "Stories do Instagram",
+        "posts": "Publicações do Instagram",
+        "videos": "Vídeos do Instagram",
+        "carousel": "Carrosséis do Instagram",
+        "audio": "Áudio do Instagram",
+        "music": "Música do Instagram",
+        "voiceovers": "Narrações do Instagram"
+      }
+    }
+  },
+  "fr": {
+    "common": {
+      "extractingAudio": "Extraction de l'Audio…",
+      "downloadError": "Échec du téléchargement de l'audio. Vérifiez le lien et réessayez.",
+      "formatAudio": "Audio {{format}}"
+    },
+    "home": {
+      "comparison": {
+        "eyebrow": "Pourquoi Get Reel Audio",
+        "h2": "Pourquoi Utiliser Notre Téléchargeur Audio Instagram ?",
+        "subtitle": "Tous les outils de téléchargement ne se valent pas. Voici comment Get Reel Audio se compare aux alternatives, fonctionnalité par fonctionnalité.",
+        "colFeature": "Fonctionnalité",
+        "colOthers": "Autres",
+        "footnote": "⚠️ = disponible sur certains outils avec des limitations · ❌ = non disponible ou inscription requise",
+        "row": {
+          "mp3Download": "Téléchargement MP3",
+          "m4aDownload": "Téléchargement M4A",
+          "noLogin": "Sans Connexion",
+          "unlimited": "Téléchargements Illimités",
+          "highQuality": "Audio Haute Qualité",
+          "fastExtraction": "Extraction Rapide",
+          "noAds": "Sans Publicité"
+        }
+      },
+      "whatCanDownload": {
+        "eyebrow": "Contenu Pris en Charge",
+        "h2": "Que Pouvez-Vous Télécharger ?",
+        "subtitle": "Get Reel Audio fonctionne avec tous les types de contenu audio Instagram — des Reels viraux aux enregistrements originaux des créateurs, et bien plus encore.",
+        "i1Title": "Audio des Reels Instagram",
+        "i1Desc": "Extrayez la musique de fond ou la voix off de n'importe quel Reel public Instagram en quelques secondes.",
+        "i2Title": "Audio des Stories Instagram",
+        "i2Desc": "Sauvegardez les pistes audio des Stories Instagram avant qu'elles ne disparaissent après 24 heures.",
+        "i3Title": "Audio des Vidéos Instagram",
+        "i3Desc": "Extrayez l'audio de n'importe quelle vidéo longue Instagram dans le format de votre choix.",
+        "i4Title": "Audio des Publications Instagram",
+        "i4Desc": "Téléchargez l'audio intégré dans les publications photo ou vidéo standard d'Instagram.",
+        "i5Title": "Musique Instagram",
+        "i5Desc": "Sauvegardez les morceaux de musique sous licence les plus populaires utilisés dans les Reels, Stories et Publications.",
+        "i6Title": "Voix Off",
+        "i6Desc": "Téléchargez les voix off, narrations et audio parlé de n'importe quelle publication publique.",
+        "i7Title": "Extraits de Podcast",
+        "i7Desc": "Capturez des extraits de podcast et des clips d'interview partagés sous forme de Reels ou de vidéos.",
+        "i8Title": "Effets Sonores",
+        "i8Desc": "Extrayez les effets sonores et échantillons audio utilisés dans le contenu créatif d'Instagram.",
+        "i9Title": "Musique Tendance",
+        "i9Desc": "Récupérez les clips audio viraux et les sons tendance avant qu'ils ne passent de mode.",
+        "i10Title": "Audio Original",
+        "i10Desc": "Téléchargez l'audio original créé et publié directement par les créateurs Instagram."
+      },
+      "statsBar": {
+        "supports": "Compatible avec",
+        "reels": "Reels Instagram",
+        "stories": "Stories Instagram",
+        "posts": "Publications Instagram",
+        "videos": "Vidéos Instagram",
+        "carousel": "Carrousels Instagram",
+        "audio": "Audio Instagram",
+        "music": "Musique Instagram",
+        "voiceovers": "Voix Off Instagram"
+      }
+    }
+  },
+  "de": {
+    "common": {
+      "extractingAudio": "Audio wird extrahiert…",
+      "downloadError": "Audio konnte nicht heruntergeladen werden. Bitte überprüfe den Link und versuche es erneut.",
+      "formatAudio": "{{format}}-Audio"
+    },
+    "home": {
+      "comparison": {
+        "eyebrow": "Warum Get Reel Audio",
+        "h2": "Warum Unseren Instagram-Audio-Downloader Nutzen?",
+        "subtitle": "Nicht alle Downloader sind gleich. So schneidet Get Reel Audio im Vergleich zu Alternativen ab — Funktion für Funktion.",
+        "colFeature": "Funktion",
+        "colOthers": "Andere",
+        "footnote": "⚠️ = bei manchen Tools mit Einschränkungen verfügbar · ❌ = nicht verfügbar oder Anmeldung erforderlich",
+        "row": {
+          "mp3Download": "MP3-Download",
+          "m4aDownload": "M4A-Download",
+          "noLogin": "Keine Anmeldung Nötig",
+          "unlimited": "Unbegrenzte Downloads",
+          "highQuality": "Hochwertiges Audio",
+          "fastExtraction": "Schnelle Extraktion",
+          "noAds": "Keine Werbung"
+        }
+      },
+      "whatCanDownload": {
+        "eyebrow": "Unterstützte Inhalte",
+        "h2": "Was Kannst Du Herunterladen?",
+        "subtitle": "Get Reel Audio funktioniert mit jeder Art von Instagram-Audioinhalt — von viralen Reels bis hin zu originalen Aufnahmen von Creatorn und allem dazwischen.",
+        "i1Title": "Instagram Reel Audio",
+        "i1Desc": "Extrahiere die Hintergrundmusik oder das Voiceover aus jedem öffentlichen Instagram Reel in Sekunden.",
+        "i2Title": "Instagram Story Audio",
+        "i2Desc": "Sichere Audiospuren aus Instagram Storys, bevor sie nach 24 Stunden verschwinden.",
+        "i3Title": "Instagram Video Audio",
+        "i3Desc": "Extrahiere das Audio aus jedem längeren Instagram-Videobeitrag im gewünschten Format.",
+        "i4Title": "Instagram Post Audio",
+        "i4Desc": "Lade das Audio herunter, das in Standard-Foto- oder Videobeiträgen von Instagram enthalten ist.",
+        "i5Title": "Instagram Musik",
+        "i5Desc": "Sichere beliebte lizenzierte Musiktitel, die in Reels, Storys und Beiträgen verwendet werden.",
+        "i6Title": "Voiceovers",
+        "i6Desc": "Lade Voiceovers, Erzählungen und gesprochenes Audio aus jedem öffentlichen Beitrag herunter.",
+        "i7Title": "Podcast-Clips",
+        "i7Desc": "Erfasse Podcast-Ausschnitte und Interview-Clips, die als Reels oder Videobeiträge geteilt wurden.",
+        "i8Title": "Soundeffekte",
+        "i8Desc": "Extrahiere Soundeffekte und Audiobeispiele aus kreativen Instagram-Inhalten.",
+        "i9Title": "Trend-Musik",
+        "i9Desc": "Sichere virale Audioclips und angesagte Sounds, bevor sie aus der Mode kommen.",
+        "i10Title": "Original-Audio",
+        "i10Desc": "Lade Original-Audio herunter, das direkt von Instagram-Creatorn erstellt und hochgeladen wurde."
+      },
+      "statsBar": {
+        "supports": "Unterstützt",
+        "reels": "Instagram Reels",
+        "stories": "Instagram Storys",
+        "posts": "Instagram Beiträge",
+        "videos": "Instagram Videos",
+        "carousel": "Instagram Karussells",
+        "audio": "Instagram Audio",
+        "music": "Instagram Musik",
+        "voiceovers": "Instagram Voiceovers"
+      }
+    }
+  },
+  "it": {
+    "common": {
+      "extractingAudio": "Estrazione Audio in Corso…",
+      "downloadError": "Impossibile scaricare l'audio. Controlla il link e riprova.",
+      "formatAudio": "Audio {{format}}"
+    },
+    "home": {
+      "comparison": {
+        "eyebrow": "Perché Get Reel Audio",
+        "h2": "Perché Usare il Nostro Downloader Audio per Instagram?",
+        "subtitle": "Non tutti i downloader sono uguali. Ecco come Get Reel Audio si confronta con le alternative, funzione per funzione.",
+        "colFeature": "Funzione",
+        "colOthers": "Altri",
+        "footnote": "⚠️ = disponibile su alcuni strumenti con limitazioni · ❌ = non disponibile o richiede registrazione",
+        "row": {
+          "mp3Download": "Download MP3",
+          "m4aDownload": "Download M4A",
+          "noLogin": "Nessun Login Richiesto",
+          "unlimited": "Download Illimitati",
+          "highQuality": "Audio di Alta Qualità",
+          "fastExtraction": "Estrazione Rapida",
+          "noAds": "Nessuna Pubblicità"
+        }
+      },
+      "whatCanDownload": {
+        "eyebrow": "Contenuti Supportati",
+        "h2": "Cosa Puoi Scaricare?",
+        "subtitle": "Get Reel Audio funziona con ogni tipo di contenuto audio di Instagram — dai Reel virali alle registrazioni originali dei creator e tutto il resto.",
+        "i1Title": "Audio dei Reel Instagram",
+        "i1Desc": "Estrai la musica di sottofondo o la voce fuori campo da qualsiasi Reel pubblico di Instagram in pochi secondi.",
+        "i2Title": "Audio delle Storie Instagram",
+        "i2Desc": "Salva le tracce audio delle Storie di Instagram prima che scompaiano dopo 24 ore.",
+        "i3Title": "Audio dei Video Instagram",
+        "i3Desc": "Estrai l'audio da qualsiasi video lungo di Instagram nel formato scelto.",
+        "i4Title": "Audio dei Post Instagram",
+        "i4Desc": "Scarica l'audio incorporato nei post standard di foto o video di Instagram.",
+        "i5Title": "Musica Instagram",
+        "i5Desc": "Salva le tracce musicali con licenza più popolari usate in Reel, Storie e Post.",
+        "i6Title": "Voci Fuori Campo",
+        "i6Desc": "Scarica voci fuori campo, narrazioni e audio parlato da qualsiasi post pubblico.",
+        "i7Title": "Clip Podcast",
+        "i7Desc": "Cattura estratti di podcast e clip di interviste condivisi come Reel o video.",
+        "i8Title": "Effetti Sonori",
+        "i8Desc": "Estrai effetti sonori e campioni audio usati nei contenuti creativi di Instagram.",
+        "i9Title": "Musica di Tendenza",
+        "i9Desc": "Prendi clip audio virali e suoni di tendenza prima che passino di moda.",
+        "i10Title": "Audio Originale",
+        "i10Desc": "Scarica audio originale creato e caricato direttamente dai creator di Instagram."
+      },
+      "statsBar": {
+        "supports": "Supporta",
+        "reels": "Reel Instagram",
+        "stories": "Storie Instagram",
+        "posts": "Post Instagram",
+        "videos": "Video Instagram",
+        "carousel": "Caroselli Instagram",
+        "audio": "Audio Instagram",
+        "music": "Musica Instagram",
+        "voiceovers": "Voci Fuori Campo Instagram"
+      }
+    }
+  },
+  "tr": {
+    "common": {
+      "extractingAudio": "Ses Çıkarılıyor…",
+      "downloadError": "Ses indirilemedi. Lütfen bağlantıyı kontrol edip tekrar deneyin.",
+      "formatAudio": "{{format}} Sesi"
+    },
+    "home": {
+      "comparison": {
+        "eyebrow": "Neden Get Reel Audio",
+        "h2": "Neden Instagram Ses İndiricimizi Kullanmalısınız?",
+        "subtitle": "Tüm indiriciler aynı değildir. İşte Get Reel Audio'nun alternatiflere kıyasla özellik özellik karşılaştırması.",
+        "colFeature": "Özellik",
+        "colOthers": "Diğerleri",
+        "footnote": "⚠️ = bazı araçlarda sınırlamalarla mevcut · ❌ = mevcut değil veya kayıt gerektiriyor",
+        "row": {
+          "mp3Download": "MP3 İndirme",
+          "m4aDownload": "M4A İndirme",
+          "noLogin": "Giriş Gerekmez",
+          "unlimited": "Sınırsız İndirme",
+          "highQuality": "Yüksek Kaliteli Ses",
+          "fastExtraction": "Hızlı Çıkarma",
+          "noAds": "Reklamsız"
+        }
+      },
+      "whatCanDownload": {
+        "eyebrow": "Desteklenen İçerik",
+        "h2": "Neler İndirebilirsiniz?",
+        "subtitle": "Get Reel Audio, viral Reels'lerden orijinal içerik üretici kayıtlarına kadar her türlü Instagram ses içeriğiyle çalışır.",
+        "i1Title": "Instagram Reels Sesi",
+        "i1Desc": "Herkese açık herhangi bir Instagram Reels'inden arka plan müziğini veya seslendirmeyi saniyeler içinde çıkarın.",
+        "i2Title": "Instagram Hikaye Sesi",
+        "i2Desc": "Instagram Hikayelerindeki ses parçalarını 24 saat içinde kaybolmadan önce kaydedin.",
+        "i3Title": "Instagram Video Sesi",
+        "i3Desc": "Herhangi bir uzun Instagram video gönderisinden istediğiniz formatta sesi çıkarın.",
+        "i4Title": "Instagram Gönderi Sesi",
+        "i4Desc": "Standart Instagram fotoğraf veya video gönderilerine gömülü sesi indirin.",
+        "i5Title": "Instagram Müziği",
+        "i5Desc": "Reels, Hikayeler ve Gönderilerde kullanılan popüler lisanslı müzik parçalarını kaydedin.",
+        "i6Title": "Seslendirmeler",
+        "i6Desc": "Herhangi bir herkese açık gönderiden seslendirme, anlatım ve konuşma sesini indirin.",
+        "i7Title": "Podcast Klipleri",
+        "i7Desc": "Reels veya video gönderileri olarak paylaşılan podcast kesitlerini ve röportaj kliplerini yakalayın.",
+        "i8Title": "Ses Efektleri",
+        "i8Desc": "Yaratıcı Instagram içeriklerinde kullanılan ses efektlerini ve ses örneklerini çıkarın.",
+        "i9Title": "Trend Müzik",
+        "i9Desc": "Popülerliğini kaybetmeden önce viral ses kliplerini ve trend sesleri kapın.",
+        "i10Title": "Orijinal Ses",
+        "i10Desc": "Instagram içerik üreticileri tarafından doğrudan oluşturulan ve yüklenen orijinal sesi indirin."
+      },
+      "statsBar": {
+        "supports": "Destekler",
+        "reels": "Instagram Reels",
+        "stories": "Instagram Hikayeleri",
+        "posts": "Instagram Gönderileri",
+        "videos": "Instagram Videoları",
+        "carousel": "Instagram Karoselleri",
+        "audio": "Instagram Sesi",
+        "music": "Instagram Müziği",
+        "voiceovers": "Instagram Seslendirmeleri"
+      }
+    }
+  },
+  "ar": {
+    "common": {
+      "extractingAudio": "جارٍ استخراج الصوت…",
+      "downloadError": "فشل تنزيل الصوت. يرجى التحقق من الرابط والمحاولة مرة أخرى.",
+      "formatAudio": "صوت {{format}}"
+    },
+    "home": {
+      "comparison": {
+        "eyebrow": "لماذا Get Reel Audio",
+        "h2": "لماذا تستخدم أداة تنزيل الصوت من إنستغرام الخاصة بنا؟",
+        "subtitle": "ليست كل أدوات التنزيل متساوية. إليك كيف تتفوق Get Reel Audio على البدائل، ميزة بميزة.",
+        "colFeature": "الميزة",
+        "colOthers": "الأخرى",
+        "footnote": "⚠️ = متوفرة في بعض الأدوات مع قيود · ❌ = غير متوفرة أو تتطلب التسجيل",
+        "row": {
+          "mp3Download": "تنزيل MP3",
+          "m4aDownload": "تنزيل M4A",
+          "noLogin": "بدون تسجيل دخول",
+          "unlimited": "تنزيلات غير محدودة",
+          "highQuality": "صوت عالي الجودة",
+          "fastExtraction": "استخراج سريع",
+          "noAds": "بدون إعلانات"
+        }
+      },
+      "whatCanDownload": {
+        "eyebrow": "المحتوى المدعوم",
+        "h2": "ماذا يمكنك تنزيله؟",
+        "subtitle": "تعمل Get Reel Audio مع كل نوع من محتوى الصوت على إنستغرام — من الريلز الرائجة إلى التسجيلات الأصلية لصناع المحتوى وكل ما بينهما.",
+        "i1Title": "صوت ريلز إنستغرام",
+        "i1Desc": "استخرج الموسيقى الخلفية أو التعليق الصوتي من أي ريلز عام على إنستغرام في ثوانٍ.",
+        "i2Title": "صوت ستوريز إنستغرام",
+        "i2Desc": "احفظ مقاطع الصوت من ستوريز إنستغرام قبل اختفائها بعد 24 ساعة.",
+        "i3Title": "صوت فيديوهات إنستغرام",
+        "i3Desc": "استخرج الصوت من أي منشور فيديو طويل على إنستغرام بالتنسيق الذي تختاره.",
+        "i4Title": "صوت منشورات إنستغرام",
+        "i4Desc": "نزّل الصوت المضمّن في منشورات الصور أو الفيديوهات القياسية على إنستغرام.",
+        "i5Title": "موسيقى إنستغرام",
+        "i5Desc": "احفظ أكثر مقاطع الموسيقى المرخصة رواجًا المستخدمة في الريلز والستوريز والمنشورات.",
+        "i6Title": "التعليقات الصوتية",
+        "i6Desc": "نزّل التعليقات الصوتية والسرد والصوت المنطوق من أي منشور عام.",
+        "i7Title": "مقاطع البودكاست",
+        "i7Desc": "التقط مقتطفات البودكاست ومقاطع المقابلات المشاركة كريلز أو منشورات فيديو.",
+        "i8Title": "المؤثرات الصوتية",
+        "i8Desc": "استخرج المؤثرات الصوتية والعينات الصوتية المستخدمة في المحتوى الإبداعي على إنستغرام.",
+        "i9Title": "الموسيقى الرائجة",
+        "i9Desc": "احصل على المقاطع الصوتية الرائجة والأصوات الشائعة قبل أن تفقد رواجها.",
+        "i10Title": "صوت أصلي",
+        "i10Desc": "نزّل الصوت الأصلي الذي أنشأه ورفعه صناع المحتوى على إنستغرام مباشرة."
+      },
+      "statsBar": {
+        "supports": "يدعم",
+        "reels": "ريلز إنستغرام",
+        "stories": "ستوريز إنستغرام",
+        "posts": "منشورات إنستغرام",
+        "videos": "فيديوهات إنستغرام",
+        "carousel": "منشورات الكاروسيل على إنستغرام",
+        "audio": "صوت إنستغرام",
+        "music": "موسيقى إنستغرام",
+        "voiceovers": "التعليقات الصوتية على إنستغرام"
+      }
+    }
+  },
+  "hi": {
+    "common": {
+      "extractingAudio": "ऑडियो एक्सट्रैक्ट किया जा रहा है…",
+      "downloadError": "ऑडियो डाउनलोड नहीं हो सका। कृपया लिंक जांचें और फिर से कोशिश करें।",
+      "formatAudio": "{{format}} ऑडियो"
+    },
+    "home": {
+      "comparison": {
+        "eyebrow": "Get Reel Audio क्यों चुनें",
+        "h2": "हमारा इंस्टाग्राम ऑडियो डाउनलोडर क्यों इस्तेमाल करें?",
+        "subtitle": "सभी डाउनलोडर एक जैसे नहीं होते। यहां देखें कि Get Reel Audio अन्य विकल्पों की तुलना में हर फीचर में कैसे बेहतर है।",
+        "colFeature": "फीचर",
+        "colOthers": "अन्य",
+        "footnote": "⚠️ = कुछ टूल्स में सीमाओं के साथ उपलब्ध · ❌ = उपलब्ध नहीं या साइन-अप ज़रूरी",
+        "row": {
+          "mp3Download": "MP3 डाउनलोड",
+          "m4aDownload": "M4A डाउनलोड",
+          "noLogin": "लॉगिन की ज़रूरत नहीं",
+          "unlimited": "असीमित डाउनलोड",
+          "highQuality": "उच्च गुणवत्ता वाला ऑडियो",
+          "fastExtraction": "तेज़ एक्सट्रैक्शन",
+          "noAds": "कोई विज्ञापन नहीं"
+        }
+      },
+      "whatCanDownload": {
+        "eyebrow": "समर्थित कंटेंट",
+        "h2": "आप क्या डाउनलोड कर सकते हैं?",
+        "subtitle": "Get Reel Audio हर तरह के इंस्टाग्राम ऑडियो कंटेंट के साथ काम करता है — वायरल रील्स से लेकर क्रिएटर की ओरिजिनल रिकॉर्डिंग्स तक।",
+        "i1Title": "इंस्टाग्राम रील ऑडियो",
+        "i1Desc": "किसी भी पब्लिक इंस्टाग्राम रील से बैकग्राउंड म्यूज़िक या वॉइसओवर सेकंडों में एक्सट्रैक्ट करें।",
+        "i2Title": "इंस्टाग्राम स्टोरी ऑडियो",
+        "i2Desc": "इंस्टाग्राम स्टोरीज़ के ऑडियो ट्रैक 24 घंटे में गायब होने से पहले सेव करें।",
+        "i3Title": "इंस्टाग्राम वीडियो ऑडियो",
+        "i3Desc": "किसी भी लंबे इंस्टाग्राम वीडियो पोस्ट से अपने पसंदीदा फॉर्मेट में ऑडियो निकालें।",
+        "i4Title": "इंस्टाग्राम पोस्ट ऑडियो",
+        "i4Desc": "स्टैंडर्ड इंस्टाग्राम फोटो या वीडियो पोस्ट में मौजूद ऑडियो डाउनलोड करें।",
+        "i5Title": "इंस्टाग्राम म्यूज़िक",
+        "i5Desc": "रील्स, स्टोरीज़ और पोस्ट में इस्तेमाल होने वाले ट्रेंडिंग लाइसेंस्ड म्यूज़िक ट्रैक सेव करें।",
+        "i6Title": "वॉइसओवर",
+        "i6Desc": "किसी भी पब्लिक पोस्ट से वॉइसओवर, नैरेशन और बोले गए ऑडियो डाउनलोड करें।",
+        "i7Title": "पॉडकास्ट क्लिप्स",
+        "i7Desc": "रील्स या वीडियो पोस्ट के रूप में शेयर की गई पॉडकास्ट क्लिप्स और इंटरव्यू के हिस्से कैप्चर करें।",
+        "i8Title": "साउंड इफेक्ट्स",
+        "i8Desc": "क्रिएटिव इंस्टाग्राम कंटेंट में इस्तेमाल हुए साउंड इफेक्ट्स और ऑडियो सैंपल्स एक्सट्रैक्ट करें।",
+        "i9Title": "ट्रेंडिंग म्यूज़िक",
+        "i9Desc": "पॉपुलैरिटी खत्म होने से पहले वायरल ऑडियो क्लिप्स और ट्रेंडिंग साउंड्स पाएं।",
+        "i10Title": "ओरिजिनल ऑडियो",
+        "i10Desc": "इंस्टाग्राम क्रिएटर्स द्वारा सीधे बनाया और अपलोड किया गया ओरिजिनल ऑडियो डाउनलोड करें।"
+      },
+      "statsBar": {
+        "supports": "सपोर्ट करता है",
+        "reels": "इंस्टाग्राम रील्स",
+        "stories": "इंस्टाग्राम स्टोरीज़",
+        "posts": "इंस्टाग्राम पोस्ट्स",
+        "videos": "इंस्टाग्राम वीडियोज़",
+        "carousel": "इंस्टाग्राम कैरोसेल",
+        "audio": "इंस्टाग्राम ऑडियो",
+        "music": "इंस्टाग्राम म्यूज़िक",
+        "voiceovers": "इंस्टाग्राम वॉइसओवर"
+      }
+    }
+  },
+  "id": {
+    "common": {
+      "extractingAudio": "Mengekstrak Audio…",
+      "downloadError": "Gagal mengunduh audio. Silakan periksa tautan dan coba lagi.",
+      "formatAudio": "Audio {{format}}"
+    },
+    "home": {
+      "comparison": {
+        "eyebrow": "Kenapa Get Reel Audio",
+        "h2": "Kenapa Menggunakan Pengunduh Audio Instagram Kami?",
+        "subtitle": "Tidak semua pengunduh sama. Berikut perbandingan Get Reel Audio dengan alternatif lain, fitur demi fitur.",
+        "colFeature": "Fitur",
+        "colOthers": "Lainnya",
+        "footnote": "⚠️ = tersedia di beberapa alat dengan keterbatasan · ❌ = tidak tersedia atau memerlukan pendaftaran",
+        "row": {
+          "mp3Download": "Unduhan MP3",
+          "m4aDownload": "Unduhan M4A",
+          "noLogin": "Tanpa Login",
+          "unlimited": "Unduhan Tanpa Batas",
+          "highQuality": "Audio Berkualitas Tinggi",
+          "fastExtraction": "Ekstraksi Cepat",
+          "noAds": "Tanpa Iklan"
+        }
+      },
+      "whatCanDownload": {
+        "eyebrow": "Konten yang Didukung",
+        "h2": "Apa yang Bisa Anda Unduh?",
+        "subtitle": "Get Reel Audio bekerja dengan semua jenis konten audio Instagram — dari Reels viral hingga rekaman asli kreator dan semua yang di antaranya.",
+        "i1Title": "Audio Reels Instagram",
+        "i1Desc": "Ekstrak musik latar atau voiceover dari Reels publik Instagram mana pun hanya dalam hitungan detik.",
+        "i2Title": "Audio Story Instagram",
+        "i2Desc": "Simpan trek audio dari Story Instagram sebelum hilang setelah 24 jam.",
+        "i3Title": "Audio Video Instagram",
+        "i3Desc": "Ambil audio dari postingan video Instagram berdurasi panjang dalam format pilihan Anda.",
+        "i4Title": "Audio Postingan Instagram",
+        "i4Desc": "Unduh audio yang tersemat dalam postingan foto atau video standar Instagram.",
+        "i5Title": "Musik Instagram",
+        "i5Desc": "Simpan lagu berlisensi yang sedang tren yang digunakan di Reels, Story, dan Postingan.",
+        "i6Title": "Voiceover",
+        "i6Desc": "Unduh voiceover, narasi, dan audio ucapan dari postingan publik mana pun.",
+        "i7Title": "Klip Podcast",
+        "i7Desc": "Tangkap potongan podcast dan klip wawancara yang dibagikan sebagai Reels atau postingan video.",
+        "i8Title": "Efek Suara",
+        "i8Desc": "Ekstrak efek suara dan sampel audio yang digunakan dalam konten kreatif Instagram.",
+        "i9Title": "Musik Trending",
+        "i9Desc": "Ambil klip audio viral dan suara yang sedang tren sebelum popularitasnya berlalu.",
+        "i10Title": "Audio Asli",
+        "i10Desc": "Unduh audio asli yang dibuat dan diunggah langsung oleh kreator Instagram."
+      },
+      "statsBar": {
+        "supports": "Mendukung",
+        "reels": "Reels Instagram",
+        "stories": "Story Instagram",
+        "posts": "Postingan Instagram",
+        "videos": "Video Instagram",
+        "carousel": "Carousel Instagram",
+        "audio": "Audio Instagram",
+        "music": "Musik Instagram",
+        "voiceovers": "Voiceover Instagram"
+      }
+    }
+  },
+  "hu": {
+    "common": {
+      "extractingAudio": "Hang Kinyerése…",
+      "downloadError": "A hang letöltése sikertelen. Ellenőrizd a linket, és próbáld újra.",
+      "formatAudio": "{{format}} Hang"
+    },
+    "home": {
+      "comparison": {
+        "eyebrow": "Miért a Get Reel Audio",
+        "h2": "Miért Használd az Instagram Hangletöltőnket?",
+        "subtitle": "Nem minden letöltő egyforma. Íme, hogyan teljesít a Get Reel Audio az alternatívákhoz képest, funkcióról funkcióra.",
+        "colFeature": "Funkció",
+        "colOthers": "Mások",
+        "footnote": "⚠️ = néhány eszközön korlátozásokkal elérhető · ❌ = nem elérhető vagy regisztrációt igényel",
+        "row": {
+          "mp3Download": "MP3 Letöltés",
+          "m4aDownload": "M4A Letöltés",
+          "noLogin": "Bejelentkezés Nélkül",
+          "unlimited": "Korlátlan Letöltés",
+          "highQuality": "Kiváló Minőségű Hang",
+          "fastExtraction": "Gyors Kinyerés",
+          "noAds": "Reklámmentes"
+        }
+      },
+      "whatCanDownload": {
+        "eyebrow": "Támogatott Tartalom",
+        "h2": "Mit Tölthetsz Le?",
+        "subtitle": "A Get Reel Audio minden típusú Instagram hangtartalommal működik — a virális Reelsektől az alkotók eredeti felvételeiig, és minden ami közte van.",
+        "i1Title": "Instagram Reels Hang",
+        "i1Desc": "Vond ki a háttérzenét vagy a narrációt bármely nyilvános Instagram Reelből másodpercek alatt.",
+        "i2Title": "Instagram Történet Hang",
+        "i2Desc": "Mentsd el az Instagram Történetek hangsávjait, mielőtt 24 óra után eltűnnének.",
+        "i3Title": "Instagram Videó Hang",
+        "i3Desc": "Vond ki a hangot bármely hosszabb Instagram videóbejegyzésből a választott formátumban.",
+        "i4Title": "Instagram Bejegyzés Hang",
+        "i4Desc": "Töltsd le a standard Instagram fotó- vagy videóbejegyzésekbe ágyazott hangot.",
+        "i5Title": "Instagram Zene",
+        "i5Desc": "Mentsd el a Reelsekben, Történetekben és Bejegyzésekben használt népszerű licencelt zenéket.",
+        "i6Title": "Narrációk",
+        "i6Desc": "Töltsd le a narrációkat és a beszélt hangot bármely nyilvános bejegyzésből.",
+        "i7Title": "Podcast Kivágatok",
+        "i7Desc": "Rögzítsd a Reelsként vagy videóbejegyzésként megosztott podcast-részleteket és interjúrészeket.",
+        "i8Title": "Hangeffektek",
+        "i8Desc": "Vond ki a kreatív Instagram-tartalmakban használt hangeffekteket és hangmintákat.",
+        "i9Title": "Trendi Zenék",
+        "i9Desc": "Szerezd meg a virális hangklipeket és trendi hangokat, mielőtt kimennének a divatból.",
+        "i10Title": "Eredeti Hang",
+        "i10Desc": "Töltsd le az Instagram alkotók által közvetlenül létrehozott és feltöltött eredeti hangot."
+      },
+      "statsBar": {
+        "supports": "Támogatja",
+        "reels": "Instagram Reels",
+        "stories": "Instagram Történetek",
+        "posts": "Instagram Bejegyzések",
+        "videos": "Instagram Videók",
+        "carousel": "Instagram Karuszelek",
+        "audio": "Instagram Hang",
+        "music": "Instagram Zene",
+        "voiceovers": "Instagram Narrációk"
+      }
+    }
+  },
+  "ru": {
+    "common": {
+      "extractingAudio": "Извлечение Аудио…",
+      "downloadError": "Не удалось скачать аудио. Проверьте ссылку и попробуйте снова.",
+      "formatAudio": "Аудио {{format}}"
+    },
+    "home": {
+      "comparison": {
+        "eyebrow": "Почему Get Reel Audio",
+        "h2": "Почему Стоит Использовать Наш Загрузчик Аудио из Instagram?",
+        "subtitle": "Не все загрузчики одинаковы. Вот как Get Reel Audio сравнивается с альтернативами по каждой функции.",
+        "colFeature": "Функция",
+        "colOthers": "Другие",
+        "footnote": "⚠️ = доступно в некоторых инструментах с ограничениями · ❌ = недоступно или требуется регистрация",
+        "row": {
+          "mp3Download": "Загрузка в MP3",
+          "m4aDownload": "Загрузка в M4A",
+          "noLogin": "Без Входа в Аккаунт",
+          "unlimited": "Неограниченные Загрузки",
+          "highQuality": "Высокое Качество Звука",
+          "fastExtraction": "Быстрое Извлечение",
+          "noAds": "Без Рекламы"
+        }
+      },
+      "whatCanDownload": {
+        "eyebrow": "Поддерживаемый Контент",
+        "h2": "Что Можно Скачать?",
+        "subtitle": "Get Reel Audio работает с любым типом аудиоконтента Instagram — от вирусных Reels до оригинальных записей авторов и всего остального.",
+        "i1Title": "Аудио из Reels Instagram",
+        "i1Desc": "Извлеките фоновую музыку или закадровый голос из любого публичного Reels в Instagram за секунды.",
+        "i2Title": "Аудио из Историй Instagram",
+        "i2Desc": "Сохраните аудиодорожки из Историй Instagram до того, как они исчезнут через 24 часа.",
+        "i3Title": "Аудио из Видео Instagram",
+        "i3Desc": "Извлеките звук из любого длинного видео в Instagram в выбранном формате.",
+        "i4Title": "Аудио из Постов Instagram",
+        "i4Desc": "Скачайте звук, встроенный в стандартные фото- или видеопосты Instagram.",
+        "i5Title": "Музыка Instagram",
+        "i5Desc": "Сохраните популярные лицензионные музыкальные треки, используемые в Reels, Историях и Постах.",
+        "i6Title": "Закадровый Голос",
+        "i6Desc": "Скачайте закадровый голос, повествование и разговорное аудио из любого публичного поста.",
+        "i7Title": "Отрывки Подкастов",
+        "i7Desc": "Захватывайте отрывки подкастов и фрагменты интервью, опубликованные как Reels или видео.",
+        "i8Title": "Звуковые Эффекты",
+        "i8Desc": "Извлекайте звуковые эффекты и аудиосэмплы, используемые в креативном контенте Instagram.",
+        "i9Title": "Трендовая Музыка",
+        "i9Desc": "Получите вирусные аудиоклипы и трендовые звуки, пока они популярны.",
+        "i10Title": "Оригинальное Аудио",
+        "i10Desc": "Скачайте оригинальное аудио, созданное и загруженное непосредственно авторами Instagram."
+      },
+      "statsBar": {
+        "supports": "Поддерживает",
+        "reels": "Reels Instagram",
+        "stories": "Истории Instagram",
+        "posts": "Посты Instagram",
+        "videos": "Видео Instagram",
+        "carousel": "Карусели Instagram",
+        "audio": "Аудио Instagram",
+        "music": "Музыка Instagram",
+        "voiceovers": "Закадровый Голос Instagram"
+      }
+    }
+  }
+}

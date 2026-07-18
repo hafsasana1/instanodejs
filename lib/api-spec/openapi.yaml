@@ -1,0 +1,237 @@
+openapi: 3.1.0
+info:
+  # Do not change the title, if the title changes, the import paths will be broken
+  title: Api
+  version: 0.1.0
+  description: InstaAudio - Instagram Audio Downloader API
+servers:
+  - url: /api
+    description: Base API path
+tags:
+  - name: health
+    description: Health operations
+  - name: download
+    description: Audio download operations
+  - name: stats
+    description: Usage statistics
+paths:
+  /healthz:
+    get:
+      operationId: healthCheck
+      tags: [health]
+      summary: Health check
+      description: Returns server health status
+      responses:
+        "200":
+          description: Healthy
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/HealthStatus"
+
+  /download:
+    post:
+      operationId: downloadAudio
+      tags: [download]
+      summary: Download audio from Instagram URL
+      description: Submits an Instagram URL (reel, post, story) and returns an audio download link with metadata
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/DownloadRequest"
+      responses:
+        "200":
+          description: Audio extracted successfully
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/DownloadResult"
+        "400":
+          description: Invalid or unsupported URL
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/ApiError"
+        "422":
+          description: Unable to extract audio from the URL
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/ApiError"
+        "429":
+          description: Rate limit exceeded
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/ApiError"
+
+  /download/history:
+    get:
+      operationId: getDownloadHistory
+      tags: [download]
+      summary: Get recent download history
+      description: Returns the most recent successful downloads (last 10)
+      responses:
+        "200":
+          description: List of recent downloads
+          content:
+            application/json:
+              schema:
+                type: array
+                items:
+                  $ref: "#/components/schemas/DownloadHistoryItem"
+
+  /stats:
+    get:
+      operationId: getStats
+      tags: [stats]
+      summary: Get usage statistics
+      description: Returns aggregate download statistics for the platform
+      responses:
+        "200":
+          description: Platform statistics
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/PlatformStats"
+
+components:
+  schemas:
+    HealthStatus:
+      type: object
+      properties:
+        status:
+          type: string
+      required:
+        - status
+
+    DownloadRequest:
+      type: object
+      required:
+        - url
+      properties:
+        url:
+          type: string
+          description: Full Instagram URL (reel, post, or story)
+          example: "https://www.instagram.com/reel/ABC123/"
+        format:
+          type: string
+          enum: [mp3, wav, m4a, ogg, flac, aac]
+          default: mp3
+          description: Output audio format
+
+    DownloadResult:
+      type: object
+      required:
+        - id
+        - url
+        - audioUrl
+        - title
+        - duration
+        - format
+        - fileSize
+        - thumbnailUrl
+        - createdAt
+      properties:
+        id:
+          type: string
+          format: uuid
+          description: Download record ID (UUID)
+        url:
+          type: string
+          description: Original Instagram URL
+        audioUrl:
+          type: string
+          description: Direct URL to download the audio file
+        title:
+          type: ["string", "null"]
+          description: Post title or caption (truncated)
+        duration:
+          type: ["integer", "null"]
+          description: Audio duration in seconds
+        format:
+          type: string
+          description: Audio format (e.g. mp3, m4a)
+        fileSize:
+          type: ["integer", "null"]
+          description: Approximate file size in bytes
+        thumbnailUrl:
+          type: ["string", "null"]
+          description: Thumbnail image URL of the post
+        createdAt:
+          type: string
+          format: date-time
+
+    DownloadHistoryItem:
+      type: object
+      required:
+        - id
+        - url
+        - title
+        - format
+        - duration
+        - createdAt
+      properties:
+        id:
+          type: string
+          format: uuid
+        url:
+          type: string
+        title:
+          type: ["string", "null"]
+        format:
+          type: string
+        duration:
+          type: ["integer", "null"]
+        thumbnailUrl:
+          type: ["string", "null"]
+        createdAt:
+          type: string
+          format: date-time
+
+    PlatformStats:
+      type: object
+      required:
+        - totalDownloads
+        - downloadsToday
+        - downloadsThisWeek
+        - averageDurationSeconds
+        - popularFormats
+      properties:
+        totalDownloads:
+          type: integer
+          description: All-time total downloads
+        downloadsToday:
+          type: integer
+          description: Downloads in the last 24 hours
+        downloadsThisWeek:
+          type: integer
+          description: Downloads in the last 7 days
+        averageDurationSeconds:
+          type: ["number", "null"]
+          description: Average audio duration across all downloads
+        popularFormats:
+          type: array
+          items:
+            $ref: "#/components/schemas/FormatCount"
+
+    FormatCount:
+      type: object
+      required:
+        - format
+        - count
+      properties:
+        format:
+          type: string
+        count:
+          type: integer
+
+    ApiError:
+      type: object
+      required:
+        - error
+      properties:
+        error:
+          type: string

@@ -1,0 +1,1 @@
+- [Imported pnpm-workspace project fails to start](imported-project-node-modules.md) — "vite: not found" / esbuild module-not-found on fresh import usually just means node_modules is missing; run pnpm install, no code changes needed.
