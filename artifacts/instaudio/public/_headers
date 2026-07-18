@@ -1,0 +1,21 @@
+# Immutable cache for all Vite-hashed assets (JS, CSS, images).
+# Vite appends a content hash to every filename in /assets/, so
+# these files are safe to cache for 1 year — Cloudflare and browsers
+# will only re-fetch when the hash changes (i.e. when content changes).
+/assets/*
+  Cache-Control: public, max-age=31536000, immutable
+
+# Sitemap and robots.txt: short cache so updates propagate quickly.
+/sitemap.xml
+  Cache-Control: public, max-age=3600
+
+/robots.txt
+  Cache-Control: public, max-age=3600
+
+# HTML pages: tell Cloudflare to revalidate frequently so re-deploys
+# are picked up fast, but allow shared caches to serve stale briefly.
+/*.html
+  Cache-Control: public, max-age=0, must-revalidate
+
+/
+  Cache-Control: public, max-age=0, must-revalidate
