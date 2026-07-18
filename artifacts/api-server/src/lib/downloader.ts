@@ -1,8 +1,22 @@
-import { execFile } from "node:child_process";
+import { execFile, execSync } from "node:child_process";
 import { promisify } from "node:util";
 import { mkdirSync, existsSync, statSync, chmodSync, writeFileSync, readFileSync } from "node:fs";
 import { join, resolve } from "node:path";
 import { logger } from "./logger";
+
+// yt-dlp is a Python zipapp (shebang: #!/usr/bin/env python3).
+// When Node spawns it directly via execFile, the child process inherits a
+// PATH that may not include Nix's python3 — so /usr/bin/env can't find it
+// and every extraction fails with ENOENT / exit 127.
+// Fix: resolve python3 once at startup and invoke yt-dlp as its argument
+// instead of letting the kernel try to run the shebang directly.
+const PYTHON3_BIN = (() => {
+  try {
+    return execSync("which python3 || command -v python3", { encoding: "utf8" }).trim().split("\n")[0] ?? "python3";
+  } catch {
+    return "python3";
+  }
+})();
 
 const execFileAsync = promisify(execFile);
 
@@ -225,7 +239,7 @@ export async function extractAudio(
     logger.debug({ url, format, attempt: attempt.label }, "yt-dlp attempt");
 
     try {
-      const result = await execFileAsync(ytDlpBin, attempt.args, {
+      const result = await execFileAsync(PYTHON3_BIN, [ytDlpBin, ...attempt.args], {
         maxBuffer: 50 * 1024 * 1024,
       });
 
