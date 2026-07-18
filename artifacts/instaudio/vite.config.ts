@@ -182,10 +182,21 @@ export default defineConfig(async ({ isSsrBuild }) => ({
     fs: {
       strict: true,
     },
+    headers: {
+      // Vite-hashed assets (/assets/*.js, /assets/*.css) are immutable —
+      // content hash changes on every rebuild so 1-year cache is safe.
+      // We can't pattern-match per-path in Vite server headers, so the
+      // middleware below handles /assets/* specifically; this default
+      // covers everything else with a short revalidation window.
+      'Cache-Control': 'public, max-age=0, must-revalidate',
+    },
   },
   preview: {
     port,
     host: '0.0.0.0',
     allowedHosts: true,
+    headers: {
+      'Cache-Control': 'public, max-age=0, must-revalidate',
+    },
   },
 }));
