@@ -16,6 +16,16 @@
     <meta name="description" content="Download Instagram audio from Reels, Stories, Posts & Highlights in MP3/M4A. No login, no app, no watermark — free & fast." />
     <meta name="robots" content="index, follow" />
     <link rel="canonical" href="https://getreelaudio.com/" />
+    <script>
+      (function () {
+        var path = window.location.pathname.replace(/\/+$/, '') || '/';
+        var url = 'https://getreelaudio.com' + path;
+        var c = document.querySelector('link[rel="canonical"]');
+        if (c) c.href = url;
+        var og = document.querySelector('meta[property="og:url"]');
+        if (og) og.content = url;
+      })();
+    </script>
     <meta property="og:title" content="Instagram Audio Downloader – GetReelAudio" />
     <meta property="og:description" content="Download Instagram audio from Reels, Stories, Posts & Highlights in MP3/M4A. No login, no app, no watermark — free & fast." />
     <meta property="og:type" content="website" />
